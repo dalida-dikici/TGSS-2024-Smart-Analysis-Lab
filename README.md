@@ -32,8 +32,8 @@ This project is a **Decision Support System** designed to analyze the **Turkish 
 I was introduced to the TGSS-2024 dataset during the Data Analysis School, organized by the Council of Higher Education (YÖK) and the Institute of Population and Social Research. This project aims to bring a modern, AI-driven perspective to the valuable data provided by these institutions.
 
 ## 🎬 Demo & Documentation
-- **Watch the Demo:** [https://youtu.be/Xh7mGCzYX9Y?si=F4HYpo7vaE3QuO2j]
-- **Access the Data:** [https://www.tgss.org.tr/]
+- **Watch the Demo:** https://youtu.be/Xh7mGCzYX9Y?si=F4HYpo7vaE3QuO2j
+- **Access the Data:** https://www.tgss.org.tr/
 
 ---
-📩 **Let's Connect:** I am a Data Scientist focused on turning complex datasets into strategic advantages. For consultancy or collaboration, feel free to reach out via [https://www.linkedin.com/in/dalida-dikici/] or DM.
+📩 **Let's Connect:** I am a Data Scientist focused on turning complex datasets into strategic advantages. For consultancy or collaboration, feel free to reach out via https://www.linkedin.com/in/dalida-dikici/ or DM.
